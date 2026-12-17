@@ -1,0 +1,8 @@
+selenium
+pytest
+pytest-html
+pytest-xdist
+pytest-rerunfailures
+python-docx
+openpyxl
+python-pptx

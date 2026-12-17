@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Documentation and deliverables for the SauceDemo Selenium and Pytest test automation project.">
+    <title>SauceDemo | STQA Final Project</title>
+    <style>
+        :root {
+            --navy: #172554;
+            --blue: #2563eb;
+            --blue-dark: #1d4ed8;
+            --ink: #1f2937;
+            --muted: #64748b;
+            --line: #e2e8f0;
+            --surface: #ffffff;
+            --background: #f5f7fb;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--ink);
+            background: var(--background);
+            line-height: 1.6;
+        }
+
+        header {
+            color: white;
+            background: linear-gradient(135deg, var(--navy), #1e40af);
+            padding: 54px 20px 46px;
+            text-align: center;
+        }
+
+        header .eyebrow {
+            margin: 0 0 10px;
+            color: #bfdbfe;
+            font-size: .82rem;
+            font-weight: 700;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3rem);
+            line-height: 1.15;
+        }
+
+        header p {
+            max-width: 760px;
+            margin: 16px auto 0;
+            color: #dbeafe;
+            font-size: 1.05rem;
+        }
+
+        main {
+            width: min(1080px, calc(100% - 32px));
+            margin: 34px auto 60px;
+        }
+
+        .intro {
+            margin-bottom: 28px;
+            padding: 22px 24px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+        }
+
+        .intro h2 { margin: 0 0 7px; font-size: 1.25rem; }
+        .intro p { margin: 0; color: var(--muted); }
+
+        .section-heading {
+            margin: 34px 0 14px;
+            font-size: 1.35rem;
+            color: var(--navy);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+            gap: 16px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            min-height: 190px;
+            padding: 21px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            box-shadow: 0 3px 12px rgba(15, 23, 42, .04);
+        }
+
+        .card .number {
+            color: var(--blue);
+            font-size: .78rem;
+            font-weight: 700;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+        }
+
+        .card h3 { margin: 8px 0 7px; font-size: 1.08rem; }
+        .card p { margin: 0 0 18px; color: var(--muted); font-size: .94rem; }
+
+        .card a {
+            align-self: flex-start;
+            margin-top: auto;
+            color: var(--blue);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .card a:hover { color: var(--blue-dark); text-decoration: underline; }
+
+        .note {
+            margin-top: 28px;
+            padding: 16px 18px;
+            border-left: 4px solid var(--blue);
+            background: #eff6ff;
+            border-radius: 8px;
+            color: #1e3a8a;
+            font-size: .92rem;
+        }
+
+        footer {
+            padding: 22px 16px;
+            text-align: center;
+            color: var(--muted);
+            border-top: 1px solid var(--line);
+            font-size: .88rem;
+        }
+
+        @media (max-width: 520px) {
+            header { padding: 42px 18px 36px; }
+            .card { min-height: 0; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <p class="eyebrow">Software Testing and Quality Assurance</p>
+        <h1>SauceDemo Test Automation Project</h1>
+        <p>Project documentation and deliverables for a Selenium WebDriver and Pytest automation framework using the Page Object Model.</p>
+    </header>
+
+    <main>
+        <section class="intro" aria-labelledby="overview-heading">
+            <h2 id="overview-heading">Project Document Center</h2>
+            <p>Use the sections below to access the project source code, documented test cases, execution evidence, reports, and presentation materials.</p>
+        </section>
+
+        <h2 class="section-heading">Project Deliverables</h2>
+        <section class="grid" aria-label="Project deliverables">
+            <article class="card">
+                <span class="number">01 · Source code</span>
+                <h3>Test Automation Framework</h3>
+                <p>Python, Selenium, Pytest, Page Object Model, configuration, fixtures, and test scripts.</p>
+                <a href="SOURCE_CODE/">Open source code folder</a>
+            </article>
+
+            <article class="card">
+                <span class="number">02 · Test cases</span>
+                <h3>Documented Test Cases</h3>
+                <p>Test scenarios, steps, test data, expected results, actual results, and execution status.</p>
+                <a href="TEST_CASES/">Open test cases folder</a>
+            </article>
+
+            <article class="card">
+                <span class="number">03 · Execution evidence</span>
+                <h3>Test Execution Reports</h3>
+                <p>Execution results showing passed, failed, and skipped tests, including the HTML report.</p>
+                <a href="TEST_REPORTS/">Open test reports folder</a>
+            </article>
+
+            <article class="card">
+                <span class="number">04 · Defect tracking</span>
+                <h3>Bug Reports</h3>
+                <p>Recorded defects, steps to reproduce, expected and actual behavior, severity, and evidence.</p>
+                <a href="BUG_REPORTS/">Open bug reports folder</a>
+            </article>
+
+            <article class="card">
+                <span class="number">05 · Project documents</span>
+                <h3>Documentation</h3>
+                <p>Test summary report, user manual, and technical documentation describing the framework.</p>
+                <a href="DOCUMENTATION/">Open documentation folder</a>
+            </article>
+
+            <article class="card">
+                <span class="number">06 · Presentation</span>
+                <h3>Project Presentation</h3>
+                <p>Slides for explaining the project scope, framework design, test execution, and results.</p>
+                <a href="PRESENTATION/">Open presentation folder</a>
+            </article>
+
+            <article class="card">
+                <span class="number">07 · Evidence</span>
+                <h3>Screenshots</h3>
+                <p>Supporting screenshots captured during test execution or used as defect evidence.</p>
+                <a href="SCREENSHOTS/">Open screenshots folder</a>
+            </article>
+
+            <article class="card">
+                <span class="number">08 · Getting started</span>
+                <h3>Project README</h3>
+                <p>Quick project description, prerequisites, installation instructions, and commands to run the tests.</p>
+                <a href="README.md">Open README</a>
+            </article>
+        </section>
+
+        <div class="note">
+            <strong>Submission check:</strong> Keep these folders beside this <code>index.html</code> file in the main project directory. Folder links work when the corresponding folders are present. If your actual filenames or folder names differ, update the links to match them.
+        </div>
+    </main>
+
+    <footer>
+        SauceDemo Web Application Test Automation Framework Using Selenium and Pytest
+    </footer>
+</body>
+</html>

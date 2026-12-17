@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="50" time="192.955" timestamp="2026-12-15T18:21:24.657414+08:00" hostname="DESKTOP-95GHLHU"><testcase classname="tests.test_cart" name="test_checkout_button" time="8.466" /><testcase classname="tests.test_cart" name="test_cart_page_loads" time="8.498" /><testcase classname="tests.test_checkout" name="test_numeric_postal_code" time="8.552" /><testcase classname="tests.test_cart" name="test_remove_product" time="14.131" /><testcase classname="tests.test_checkout" name="test_checkout_page_loads" time="6.896" /><testcase classname="tests.test_cart" name="test_verify_selected_product" time="6.979" /><testcase classname="tests.test_cart" name="test_checkout_with_empty_cart" time="12.727" /><testcase classname="tests.test_cart" name="test_verify_product_price" time="6.717" /><testcase classname="tests.test_checkout" name="test_invalid_credentials[-Doe-1234-Error: First Name is required]" time="7.072" /><testcase classname="tests.test_cart" name="test_remove_all_products" time="15.229" /><testcase classname="tests.test_checkout" name="test_valid_credentials" time="8.359" /><testcase classname="tests.test_checkout" name="test_invalid_credentials[John--1234-Error: Last Name is required]" time="7.620" /><testcase classname="tests.test_inventory" name="test_sort_prices_lohi" time="7.085" /><testcase classname="tests.test_cart" name="test_continue_shopping_button" time="7.295" /><testcase classname="tests.test_checkout" name="test_invalid_credentials[John-Doe--Error: Postal Code is required]" time="7.446" /><testcase classname="tests.test_inventory" name="test_remove_one_product" time="7.839" /><testcase classname="tests.test_inventory" name="test_sort_prices_hilo" time="8.006" /><testcase classname="tests.test_checkout" name="test_invalid_credentials[?!_|\\/,.~$%^@#&amp;*()-_=+&gt;&lt;1-Doe-1234-Error: Invalid Credentials]" time="21.700" /><testcase classname="tests.test_checkout" name="test_invalid_credentials[---Error: First Name is required]" time="7.751" /><testcase classname="tests.test_inventory" name="test_add_one_product" time="8.964" /><testcase classname="tests.test_inventory" name="test_inventory_page_loads" time="7.843" /><testcase classname="tests.test_inventory" name="test_add_multiple_products" time="9.331" /><testcase classname="tests.test_inventory" name="test_product_count" time="21.547" /><testcase classname="tests.test_checkout" name="test_invalid_credentials[?!_|\\/,.~$%^@#&amp;*()-_=+&gt;&lt;1-Doe-1234-Error: Invalid Credentials]" time="27.626" /><testcase classname="tests.test_inventory" name="test_visible_product_desc" time="21.885" /><testcase classname="tests.test_inventory" name="test_visible_product_names" time="21.823" /><testcase classname="tests.test_inventory" name="test_visible_product_prices" time="14.904" /><testcase classname="tests.test_login" name="test_valid_login" time="15.187" /><testcase classname="tests.test_inventory" name="test_visible_product_image" time="14.892" /><testcase classname="tests.test_login" name="test_invalid_login[invalid_user-secret_sauce-Epic sadface: Username and password do not match any user in this service]" time="12.350" /><testcase classname="tests.test_login" name="test_invalid_login[-secret_sauce-Epic sadface: Username is required]" time="12.263" /><testcase classname="tests.test_login" name="test_invalid_login[standard_user-wrong_password-Epic sadface: Username and password do not match any user in this service]" time="12.478" /><testcase classname="tests.test_checkout" name="test_invalid_credentials[?!_|\\/,.~$%^@#&amp;*()-_=+&gt;&lt;1-Doe-1234-Error: Invalid Credentials]" time="25.857" /><testcase classname="tests.test_login" name="test_invalid_login[locked_out_user-secret_sauce-Epic sadface: Sorry, this user has been locked out.]" time="12.167" /><testcase classname="tests.test_login" name="test_invalid_login[standard_user--Epic sadface: Password is required]" time="12.193" /><testcase classname="tests.test_login" name="test_invalid_login[--Epic sadface: Username is required]" time="12.339" /><testcase classname="tests.test_logout" name="test_logout" time="12.553" /><testcase classname="tests.test_logout" name="test_access_inventory_after_logout" time="12.804" /><testcase classname="tests.test_login" name="test_invalid_login[STANDARD_USER-secret_sauce-Epic sadface: Username and password do not match any user in this service]" time="13.514" /><testcase classname="tests.test_checkout" name="test_invalid_credentials[?!_|\\/,.~$%^@#&amp;*()-_=+&gt;&lt;1-Doe-1234-Error: Invalid Credentials]" time="22.692"><failure message="selenium.common.exceptions.TimeoutException: Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff7a2d808f5]&#10;&#09;(No symbol) [0x7ff7a2c7d510]&#10;&#09;(No symbol) [0x7ff7a2b115bd]&#10;&#09;(No symbol) [0x7ff7a336a671]&#10;&#09;(No symbol) [0x7ff7a336a8cc]&#10;&#09;(No symbol) [0x7ff7a3396917]&#10;&#09;(No symbol) [0x7ff7a2b45b71]&#10;&#09;(No symbol) [0x7ff7a2b2a87b]&#10;&#09;(No symbol) [0x7ff7a2b2bbc3]&#10;&#09;(No symbol) [0x7ff7a325695f]&#10;&#09;(No symbol) [0x7ff7a32764f8]&#10;&#09;(No symbol) [0x7ff7a326a930]&#10;[+7 more lines; full report in element text]">logged_in_driver = &lt;selenium.webdriver.chrome.webdriver.WebDriver (session="bd598a2d1e50744f0ba4ca194416e8cd")&gt;, fname = '?!_|\\/,.~$%^@#&amp;*()-_=+&gt;&lt;1'
+lname = 'Doe', pcode = '1234', error_message = 'Error: Invalid Credentials'
+
+    @pytest.mark.parametrize(
+        "fname, lname, pcode, error_message",
+        [
+            ("", "Doe", "1234", "Error: First Name is required"),
+            ("John", "", "1234", "Error: Last Name is required"),
+            ("John", "Doe", "", "Error: Postal Code is required"),
+            ("", "", "", "Error: First Name is required"),
+            ("?!_|\\/,.~$%^@#&amp;*()-_=+&gt;&lt;1", "Doe", "1234", "Error: Invalid Credentials")
+        ]
+    )
+    def test_invalid_credentials(logged_in_driver, fname, lname, pcode, error_message):
+        inventory = InventoryPage(logged_in_driver)
+        inventory.add_backpack_to_cart()
+        inventory.click_cart()
+    
+        cart = CartPage(logged_in_driver)
+        cart.proceed_to_checkout()
+    
+        checkout = CheckoutPage(logged_in_driver)
+        checkout.form(fname, lname, pcode)
+    
+&gt;       assert checkout.get_error_message() == error_message
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_checkout.py:68: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pages\checkout_page.py:22: in get_error_message
+    return self.find(self.ERROR_MESSAGE).text
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pages\base_page.py:12: in find
+    return self.wait.until(EC.visibility_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;selenium.webdriver.support.wait.WebDriverWait (session="bd598a2d1e50744f0ba4ca194416e8cd")&gt;
+method = &lt;function visibility_of_element_located.&lt;locals&gt;._predicate at 0x00000285293D9170&gt;, message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -&gt; T:
+        """Wait until the method returns a value that is not False.
+    
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+    
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+    
+        Returns:
+            The result of the last call to `method`.
+    
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+    
+        Example:
+            &gt;&gt;&gt; from selenium.webdriver.common.by import By
+            &gt;&gt;&gt; from selenium.webdriver.support.wait import WebDriverWait
+            &gt;&gt;&gt; from selenium.webdriver.support import expected_conditions as EC
+            &gt;&gt;&gt;
+            &gt;&gt;&gt; # Wait until an element is visible on the page
+            &gt;&gt;&gt; wait = WebDriverWait(driver, 10)
+            &gt;&gt;&gt; element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            &gt;&gt;&gt; print(element.text)
+        """
+        screen = None
+        stacktrace = None
+    
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() &gt; end_time:
+                break
+            time.sleep(self._poll)
+&gt;       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message: 
+E       Stacktrace:
+E       Symbols not available. Dumping unresolved backtrace:
+E       	(No symbol) [0x7ff7a2d808f5]
+E       	(No symbol) [0x7ff7a2c7d510]
+E       	(No symbol) [0x7ff7a2b115bd]
+E       	(No symbol) [0x7ff7a336a671]
+E       	(No symbol) [0x7ff7a336a8cc]
+E       	(No symbol) [0x7ff7a3396917]
+E       	(No symbol) [0x7ff7a2b45b71]
+E       	(No symbol) [0x7ff7a2b2a87b]
+E       	(No symbol) [0x7ff7a2b2bbc3]
+E       	(No symbol) [0x7ff7a325695f]
+E       	(No symbol) [0x7ff7a32764f8]
+E       	(No symbol) [0x7ff7a326a930]
+E       	(No symbol) [0x7ff7a2eaa1ee]
+E       	(No symbol) [0x7ff7a2c8da93]
+E       	(No symbol) [0x7ff7a2c880c4]
+E       	(No symbol) [0x7ff7a2c8824e]
+E       	(No symbol) [0x7ff7a2c7008c]
+E       	(No symbol) [0x7ffc225adda7]
+E       	(No symbol) [0x7ffc248d9c6c]
+
+..\..\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\selenium\webdriver\support\wait.py:121: TimeoutException</failure></testcase><testcase classname="tests.test_order" name="test_verify_checkout_item_list" time="21.343" /><testcase classname="tests.test_inventory" name="test_sort_products_az" time="26.706" /><testcase classname="tests.test_order" name="test_order_subtotal" time="28.016" /><testcase classname="tests.test_order" name="test_item_subtotal" time="27.947" /><testcase classname="tests.test_order" name="test_cancel_order" time="21.679" /><testcase classname="tests.test_inventory" name="test_sort_products_za" time="16.165" /><testcase classname="tests.test_order" name="test_order_tax" time="15.872" /><testcase classname="tests.test_order" name="test_order_total" time="16.065" /><testcase classname="tests.test_order" name="test_finish_empty_order" time="11.784" /><testcase classname="tests.test_order" name="test_confirm_message" time="11.604" /><testcase classname="tests.test_order" name="test_complete_order" time="11.908" /><testcase classname="tests.test_order" name="test_finish_order" time="12.465" /><testcase classname="tests.test_order" name="test_back_home" time="6.564" /></testsuite></testsuites>
